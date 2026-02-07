@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber-Strength Shield | Rohith</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="card">
+        <header>
+            <h1>PASSWORD STRENGTH ANALYZER</h1>
+            <p>Real-time security entropy analysis</p>
+        </header>
+
+        <div class="input-wrapper">
+            <input type="password" id="password" placeholder="Enter secret password...">
+            <button id="toggleBtn" title="Toggle Visibility">👁️</button>
+        </div>
+
+        <div class="button-area">
+            <button id="checkSecurityBtn">Check Security</button>
+        </div>
+
+        <div id="resultsArea" class="hidden">
+            <div class="meter-container">
+                <div id="strength-bar"></div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <small>LEVEL</small>
+                    <div id="statusText">NULL</div>
+                </div>
+                <div class="stat-box">
+                    <small>CRACK TIME</small>
+                    <div id="crackTime">~0s</div>
+                </div>
+            </div>
+        </div>
+
+        <ul class="requirements">
+            <li data-rule="length">Min 8 characters</li>
+            <li data-rule="upper">Uppercase (A-Z)</li>
+            <li data-rule="num">Digit (0-9)</li>
+            <li data-rule="special">Symbol (!@#$)</li>
+        </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
